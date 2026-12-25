@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#06130d">
+
+    <meta name="description"
+          content="Justine Nangcas — Web Developer and BSIT Student">
+
+    <title>Justine Nangcas | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=motion-8">
+
+    <script src="../javascript/script.js?v=motion-8" defer></script>
+    <noscript>
+        <style>
+            @media (max-width: 700px) {
+                .nav-toggle { display: none; }
+                .floating-header { gap: 10px; }
+                .primary-nav {
+                    position: static;
+                    flex-direction: row;
+                    align-items: center;
+                    min-width: 0;
+                    overflow-x: auto;
+                    opacity: 1;
+                    visibility: visible;
+                    transform: none;
+                    padding: 0;
+                    border: 0;
+                    background: transparent;
+                }
+                .primary-nav a { flex-shrink: 0; }
+            }
+        </style>
+    </noscript>
+</head>
+
+<body>
+
+    <!-- Ambient background -->
+    <div class="ambient" aria-hidden="true">
+        <div class="fog fog-one"></div>
+        <div class="fog fog-two"></div>
+        <div class="fog fog-three"></div>
+    </div>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="floating-header">
+
+        <a class="brand" href="#home"
+           aria-label="Justine Nangcas, Home">
+            JN<span>.</span>
+        </a>
+
+        <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-nav">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="primary-nav" class="primary-nav"
+             aria-label="Main navigation">
+
+            <a class="nav-link active" href="#home">
+                Home
+            </a>
+
+            <a class="nav-link" href="#about">
+                About
+            </a>
+
+            <a class="nav-link" href="#projects">
+                Projects
+            </a>
+
+            <a class="nav-link" href="#skills">
+                Skills
+            </a>
+
+            <a class="nav-link" href="#certificates">
+                My Certifications
+            </a>
+
+            <a class="nav-link" href="#contact">
+                Contact
+            </a>
+
+            <a class="github-link"
+               href="https://github.com/Mr-404dotcom"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-inner wrap">
+
+                <div class="hero-copy">
+                    
+                    <p class="micro-label hero-animate">
+                        <span class="pulse-dot"></span>
+                        PERSONAL PORTFOLIO
+                    </p>
+
+                    <h1 class="hero-animate">
+                        Hi, I’m<br>
+                        <span>Justine.</span>
+                    </h1>
+
+                    <p class="hero-lede hero-animate">
+                        A web developer, creative thinker, and
+                        technology enthusiast passionate about
+                        building modern digital experiences.
+                    </p>
+
+                    <p class="hero-detail hero-animate">
+                        I enjoy turning ideas into functional web
+                        applications, exploring new technologies,
+                        and continuously improving my development
+                        skills through practical projects.
+                    </p>
+
+                    <div class="hero-tags">
+                        <span>Web Development</span>
+                        <span>Frontend & Backend</span>
+                        <span>Creative Development</span>
+                    </div>
+
+                    <div class="hero-actions hero-animate">
+
+                        <a class="button button-primary"
+                           href="#projects">
+                            Explore My Work
+                            <span>↘</span>
+                        </a>
+
+                        <a class="button button-quiet"
+                           href="#contact">
+                            Get In Touch
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                    <p class="hero-location hero-animate">
+                        <span>⌖</span>
+                        METRO MANILA, PHILIPPINES
+                    </p>
+
+                </div>
+
+                <!-- Developer ID card -->
+
+                <div class="identity-stage" id="identity-stage">
+
+                    <div class="lanyard" aria-hidden="true">
+                        <span></span>
+                    </div>
+
+                    <div class="card-clip" aria-hidden="true">
+                    </div>
+
+                    <article class="identity-card">
+
+                        <div class="id-head">
+
+                            <strong class="id-symbol">
+                                JN<span>.</span>
+                            </strong>
+
+                            <span>
+                                INFORMATION<br>
+                                TECHNOLOGY
+                            </span>
+
+                        </div>
+
+                        <div class="id-photo">
+                            <img
+                                src="../images/jay.jpg"
+                                alt="Portrait of Justine Nangcas">
+                        </div>
+
+                        <div class="id-person">
+                            <h2>Justine Nangcas</h2>
+
+                            <p>
+                                <span class="pulse-dot"></span>
+                                WEB DEVELOPER
+                            </p>
+                        </div>
+
+                        <div class="id-rule"></div>
+
+                        <dl class="id-data">
+
+                            <div>
+                                <dt>NAME</dt>
+                                <dd>Justine Nangcas</dd>
+                            </div>
+
+                            <div>
+                                <dt>COLLEGE</dt>
+                                <dd>
+                                    Bestlink College of the Philippines
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>COURSE</dt>
+                                <dd>
+                                    BS Information Technology
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <div class="id-footer">
+                            <span>BS INFORMATION TECHNOLOGY</span>
+                            <span>PH / 2026</span>
+                        </div>
+
+                    </article>
+
+                    <span class="stage-caption">
+                        A little about me ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom wrap">
+
+                <span>BUILDING WITH INTENTION</span>
+
+                <a href="#about">
+                    SCROLL TO DISCOVER ↓
+                </a>
+
+                <span>01 — 06</span>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about"
+                 class="content-section about-section wrap">
+
+            <div class="section-intro reveal">
+
+                <p class="section-index">
+                    01 / ABOUT
+                </p>
+
+                <h2>
+                    Grounded in learning.<br>
+                    <span>Driven by making.</span>
+                </h2>
+
+            </div>
+
+            <div class="about-copy reveal">
+
+                <p class="copy-lead">
+                    I’m pursuing a Bachelor of Science in
+                    Information Technology at Bestlink College
+                    of the Philippines, with a growing focus
+                    on web development.
+                </p>
+
+                <p>
+                    I’m interested in creating applications
+                    that are functional, accessible, and
+                    easy to use. Academic and personal projects
+                    have helped me explore frontend and backend
+                    development.
+                </p>
+
+                <p>
+                    My goal is to keep developing my skills
+                    while creating digital experiences that
+                    solve real problems.
+                </p>
+
+                <div class="about-facts">
+
+                    <div>
+                        <span>LOCATION</span>
+                        <strong>Metro Manila, PH</strong>
+                    </div>
+
+                    <div>
+                        <span>FOCUS</span>
+                        <strong>Web Development</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section id="projects"
+                 class="content-section wrap">
+
+            <div class="section-top reveal">
+
+                <div>
+
+                    <p class="section-index">
+                        02 / SELECTED WORK
+                    </p>
+
+                    <h2>
+                        Featured <span>Projects.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+                    A collection of projects exploring
+                    practical web development and interface design.
+                </p>
+
+            </div>
+
+            <div class="work-grid">
+
+                <!-- Project 1 -->
+
+                <article class="work-card work-wide reveal">
+
+                    <a class="work-visual pdams-visual"
+                       href="https://e-pdams.freedev.app/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <div class="mock-window">
+
+                            <div class="mock-toolbar">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <span>E-PDAMS</span>
+                            </div>
+
+                            <div class="dashboard-mock">
+
+                                <div class="mock-sidebar">
+                                    <b>EP</b>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="mock-content">
+
+                                    <p>STUDENT MANAGEMENT</p>
+
+                                    <h3>Dashboard</h3>
+
+                                    <div class="mock-stats">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+
+                                    <div class="mock-chart"></div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <span class="visual-badge">
+                            LIVE PROJECT ↗
+                        </span>
+
+                    </a>
+
+                    <div class="work-info">
+
+                        <p class="work-type">
+                            01 / STUDENT MANAGEMENT
+                        </p>
+
+                        <h3>E-PDAMS</h3>
+
+                        <p>
+                            A platform for managing student
+                            violations and disciplinary records.
+                        </p>
+
+                        <div class="work-bottom">
+
+                            <div class="tech-list">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+
+                            <a class="work-open"
+                               href="https://e-pdams.freedev.app/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Visit E-PDAMS">
+                                ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 2 -->
+
+                <article class="work-card reveal">
+
+                    <a class="work-visual guidance-visual"
+                       href="https://myrepository-two-tau.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <div class="mock-window">
+
+                            <div class="mock-toolbar">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <span>Guidance</span>
+                            </div>
+
+                            <div class="mock-landing">
+
+                                <p>STUDENT WELLBEING</p>
+
+                                <h3>
+                                    There’s support<br>
+                                    for every step.
+                                </h3>
+
+                                <span class="mock-button">
+                                    Explore resources ↗
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <span class="visual-badge">
+                            LIVE PROJECT ↗
+                        </span>
+
+                    </a>
+
+                    <div class="work-info">
+
+                        <p class="work-type">
+                            02 / STUDENT SUPPORT
+                        </p>
+
+                        <h3>Guidance</h3>
+
+                        <p>
+                            A student support system for academic
+                            and personal development.
+                        </p>
+
+                        <div class="work-bottom">
+
+                            <div class="tech-list">
+                                <span>React</span>
+                                <span>Vite</span>
+                                <span>Tailwind</span>
+                            </div>
+
+                            <a class="work-open"
+                               href="https://myrepository-two-tau.vercel.app/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Visit Guidance">
+                                ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 3 -->
+
+                <article class="work-card reveal">
+
+                    <div class="work-visual nova-visual">
+
+                        <div class="mock-window">
+
+                            <div class="mock-toolbar">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <span>Nova Store</span>
+                            </div>
+
+                            <div class="mock-landing">
+
+                                <p>THE EVERYDAY EDIT</p>
+
+                                <h3>
+                                    Find your<br>
+                                    next favorite.
+                                </h3>
+
+                                <span class="mock-button">
+                                    Discover the collection
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <span class="visual-badge">
+                            PROJECT PREVIEW
+                        </span>
+
+                    </div>
+
+                    <div class="work-info">
+
+                        <p class="work-type">
+                            03 / E-COMMERCE
+                        </p>
+
+                        <h3>Nova Store</h3>
+
+                        <p>
+                            An e-commerce interface concept
+                            focused on product discovery.
+                        </p>
+
+                        <div class="work-bottom">
+
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section id="skills"
+                 class="content-section skills-section wrap">
+
+            <div class="section-intro reveal">
+
+                <p class="section-index">
+                    03 / TECHNOLOGY
+                </p>
+
+                <h2>
+                    My <span>Stack.</span>
+                </h2>
+
+                <p class="muted">
+                    Technologies I use and continue to explore.
+                </p>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-no">01</span>
+
+                    <h3>Frontend</h3>
+
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Tailwind</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-no">02</span>
+
+                    <h3>Backend</h3>
+
+                    <div class="skill-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-no">03</span>
+
+                    <h3>Development Tools</h3>
+
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Vite</span>
+                        <span>VS Code</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-no">04</span>
+
+                    <h3>Design</h3>
+
+                    <div class="skill-tags">
+                        <span>Responsive UI</span>
+                        <span>Prototyping</span>
+                        <span>UI Design</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CERTIFICATES ================= -->
+
+        <section id="certificates"
+                 class="content-section wrap">
+
+            <div class="section-top reveal">
+
+                <div>
+
+                    <p class="section-index">
+                        04 / CERTIFICATES
+                    </p>
+
+                    <h2>
+                        Learning <span>Milestones.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Certificates from my continued development
+                    in web technologies.
+                </p>
+
+            </div>
+
+            <div class="certificate-grid">
+
+                <a class="certificate-card reveal"
+                   href="../pdf/JavaScript Certificate.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="certificate-preview">
+                        <small>CERTIFICATE</small>
+                        <strong>JavaScript</strong>
+                        <span>ACHIEVEMENT</span>
+                    </div>
+
+                    <div class="certificate-meta">
+                        <h3>JavaScript</h3>
+                        <span>View PDF ↗</span>
+                    </div>
+
+                </a>
+
+                <a class="certificate-card reveal"
+                   href="../pdf/React Certificate.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="certificate-preview">
+                        <small>CERTIFICATE</small>
+                        <strong>React</strong>
+                        <span>ACHIEVEMENT</span>
+                    </div>
+
+                    <div class="certificate-meta">
+                        <h3>React</h3>
+                        <span>View PDF ↗</span>
+                    </div>
+
+                </a>
+
+                <a class="certificate-card reveal"
+                   href="../pdf/HTML Certificate.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="certificate-preview">
+                        <small>CERTIFICATE</small>
+                        <strong>HTML</strong>
+                        <span>ACHIEVEMENT</span>
+                    </div>
+
+                    <div class="certificate-meta">
+                        <h3>HTML</h3>
+                        <span>View PDF ↗</span>
+                    </div>
+
+                </a>
+
+                <a class="certificate-card reveal"
+                   href="../pdf/CSS Certificate.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="certificate-preview">
+                        <small>CERTIFICATE</small>
+                        <strong>CSS</strong>
+                        <span>ACHIEVEMENT</span>
+                    </div>
+
+                    <div class="certificate-meta">
+                        <h3>CSS</h3>
+                        <span>View PDF ↗</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================= JOURNEY ================= -->
+
+        <section id="experience"
+                 class="content-section wrap">
+
+            <div class="section-intro reveal">
+
+                <p class="section-index">
+                    05 / JOURNEY
+                </p>
+
+                <h2>
+                    My <span>Experience.</span>
+                </h2>
+
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-row reveal">
+
+                    <span class="timeline-date">
+                        2026
+                    </span>
+
+                    <span class="timeline-node"></span>
+
+                    <div>
+
+                        <p class="timeline-label">
+                            ACADEMIC LEADERSHIP
+                        </p>
+
+                        <h3>Team Development</h3>
+
+                        <p>
+                            Collaborating with classmates on
+                            academic projects and development tasks.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="timeline-row reveal">
+
+                    <span class="timeline-date">
+                        2026
+                    </span>
+
+                    <span class="timeline-node"></span>
+
+                    <div>
+
+                        <p class="timeline-label">
+                            SOFTWARE DEVELOPMENT
+                        </p>
+
+                        <h3>Academic Web Projects</h3>
+
+                        <p>
+                            Building web applications using
+                            frontend and backend technologies.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="timeline-row reveal">
+
+                    <span class="timeline-date">
+                        2024 — NOW
+                    </span>
+
+                    <span class="timeline-node"></span>
+
+                    <div>
+
+                        <p class="timeline-label">
+                            BACHELOR’S DEGREE
+                        </p>
+
+                        <h3>
+                            BS Information Technology
+                        </h3>
+
+                        <p>
+                            Bestlink College of the Philippines.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact"
+                 class="contact-section">
+
+            <div class="contact-inner wrap">
+
+                <div class="contact-heading reveal">
+
+                    <p class="section-index">
+                        06 / CONTACT
+                    </p>
+
+                    <span class="contact-available">
+                        <span class="pulse-dot"></span>
+                        OPEN TO OPPORTUNITIES
+                    </span>
+
+                </div>
+
+                <p class="contact-kicker reveal">
+                    Have an idea you’re excited about?
+                </p>
+
+                <h2 class="reveal">
+                    Let’s build<br>
+                    <span>something useful.</span>
+                </h2>
+
+                <div class="contact-bottom reveal">
+
+                    <p>
+                        I’d love to hear what you’re working on.
+                        Reach out and tell me a little about
+                        your project.
+                    </p>
+
+                    <a class="button button-primary"
+                       href="mailto:nangcasjustinejay@gmail.com">
+
+                        Start a Conversation ↗
+
+                    </a>
+
+                </div>
+
+                <div class="contact-links">
+
+                    <a href="mailto:nangcasjustinejay@gmail.com">
+                        Email ↗
+                    </a>
+
+                    <a href="https://github.com/Mr-404dotcom"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://linkedin.com/in/justine-jay-nangcas-7805a7415"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer wrap">
+
+        <a class="brand" href="#home">
+            JN<span>.</span>
+        </a>
+
+        <p>
+            © 2026 JUSTINE NANGCAS
+        </p>
+
+        <a href="#home">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+</body>
+</html>
